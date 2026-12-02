@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "0.1.57",
+      "date": "2026-12-02",
+      "sections": [
+        {
+          "title": "Mejoras",
+          "items": [
+            "Cabecera: Fortnite, Kick, RPC, Iniciar y tu perfil ocupan todo el trozo central y se leen mejor."
+          ]
+        },
+        {
+          "title": "Correcciones",
+          "items": [
+            "Taquilla BR: ya no salen emotes basura de quests o bundles (Quest_, TBundle_, etc.) con nombre raro y sin icono."
+          ]
+        }
+      ]
+    },
+    {
       "version": "0.1.56",
       "date": "2026-12-02",
       "sections": [
