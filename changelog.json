@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "version": "0.1.59",
+      "date": "2026-12-03",
+      "sections": [
+        {
+          "title": "Correcciones",
+          "items": [
+            "Auto Queue: al acabar la partida pulsa Return to Lobby de verdad, sin quedarse en buscando ni spamear Esc hasta que Fortnite te saque.",
+            "Auto Queue: nueva captura del botón lavanda actual y, si se atasca, prioriza ese click antes que Esc."
+          ]
+        }
+      ]
+    },
+    {
       "version": "0.1.58",
       "date": "2026-12-03",
       "sections": [
