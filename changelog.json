@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "version": "0.1.58",
+      "date": "2026-12-03",
+      "sections": [
+        {
+          "title": "Mejoras",
+          "items": [
+            "Taquilla BR: si un icono no carga, Mia prueba otras imágenes del mismo ítem en vez de dejar la carta vacía.",
+            "Taquilla BR: los ítems faltantes muestran nombre legible cuando Epic no trae el título.",
+            "Auto Queue: más capturas en inglés para Volver al lobby, Ready y Play Again, así sigue la cola sin quedarse pillado.",
+            "Auto Queue: en pantallas de búsqueda o carga ya no pulsa Esc a lo loco."
+          ]
+        },
+        {
+          "title": "Correcciones",
+          "items": [
+            "Auto Queue: Volver al lobby reconoce mejor el botón al acabar la partida (DPI y colores distintos)."
+          ]
+        }
+      ]
+    },
+    {
       "version": "0.1.57",
       "date": "2026-12-02",
       "sections": [
