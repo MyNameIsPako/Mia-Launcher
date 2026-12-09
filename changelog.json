@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "version": "0.1.60",
+      "date": "2026-12-09",
+      "sections": [
+        {
+          "title": "Novedades",
+          "items": [
+            "Sumario BR: Infinito (Infinite Royale) con nivel, mejor marca, mejor de temporada e infinitos eliminados, en lugar de coronas, oro, estrellas y XP descansado.",
+            "Espíritus: temporada actual C8 S1, con Treasure Hunters en sesiones pasadas."
+          ]
+        },
+        {
+          "title": "Mejoras",
+          "items": [
+            "Info BR: sin battlestars ni puntos de estilo, alineado con Discord.",
+            "Temporadas pasadas: las Vics muestran coronas e Infinito juntos cuando toca.",
+            "Etiqueta de temporada en Sumario e Info con el nombre localizado (sin el número crudo).",
+            "Login Epic más estable frente a bloqueos del WAF."
+          ]
+        },
+        {
+          "title": "Correcciones",
+          "items": [
+            "Auto Queue y Treasure Counter quedan deprecados: los dejamos un tiempo por si vuelve el token pirata, si no, se eliminan del todo."
+          ]
+        }
+      ]
+    },
+    {
       "version": "0.1.59",
       "date": "2026-12-03",
       "sections": [
