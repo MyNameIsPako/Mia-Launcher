@@ -1,6 +1,25 @@
 {
   "entries": [
     {
+      "version": "0.1.61",
+      "date": "2026-12-26",
+      "sections": [
+        {
+          "title": "Correcciones",
+          "items": [
+            "Estado personalizado: ahora se mantiene conectado y se refleja mejor en Fortnite, igual que en el bot de Discord.",
+            "Estado personalizado: si se corta la conexión o caduca la sesión, se recupera y reconecta solo sin quedarse bloqueado."
+          ]
+        },
+        {
+          "title": "Mejoras",
+          "items": [
+            "Estado personalizado: respeta el modo de presencia que eliges (en línea, ausente, etc.) y aplica los cambios antes."
+          ]
+        }
+      ]
+    },
+    {
       "version": "0.1.60",
       "date": "2026-12-09",
       "sections": [
