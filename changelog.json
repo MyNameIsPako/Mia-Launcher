@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "version": "0.1.62",
+      "date": "2026-12-29",
+      "sections": [
+        {
+          "title": "Correcciones",
+          "items": [
+            "Notificaciones: el icono de carga ya no se superpone al texto de los avisos (por ejemplo al iniciar Fortnite).",
+            "Macros: el aviso de Mia Premium ya no menciona kuda.gg, solo te indica pasarte por Lounge si te interesa."
+          ]
+        }
+      ]
+    },
+    {
       "version": "0.1.61",
       "date": "2026-12-26",
       "sections": [
