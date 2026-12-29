@@ -1,11 +1,11 @@
 {
-  "version": "0.1.61",
-  "notes": "## Mia Launcher v0.1.61\n\n_2026-12-26_\n\n### Correcciones\n\n- Estado personalizado: ahora se mantiene conectado y se refleja mejor en Fortnite, igual que en el bot de Discord.\n- Estado personalizado: si se corta la conexión o caduca la sesión, se recupera y reconecta solo sin quedarse bloqueado.\n\n### Mejoras\n\n- Estado personalizado: respeta el modo de presencia que eliges (en línea, ausente, etc.) y aplica los cambios antes.\n\n### Cómo actualizar\n\n- **Usuarios con el launcher instalado:** abre Mia Launcher; el actualizador descargará e instalará esta versión automáticamente.\n- **Instalación nueva:** descarga `Mia-Launcher_0.1.61_x64-setup.exe` en los assets de esta release y ejecuta el instalador.\n\n### Requisitos\n\n- Windows 10 u 11 (64 bits)\n- Conexión a internet estable\n- Cuenta de Discord (inicio de sesión obligatorio)\n\n### Soporte\n\n- Web: https://miadsc.xyz\n- Discord: https://discord.gg/miabot\n\n---\n\n*Mia Launcher no está afiliado a Epic Games. Fortnite es marca registrada de Epic Games, Inc.*",
-  "pub_date": "2026-12-26T02:01:30.809Z",
+  "version": "0.1.62",
+  "notes": "## Mia Launcher v0.1.62\n\n_2026-12-29_\n\n### Correcciones\n\n- Notificaciones: el icono de carga ya no se superpone al texto de los avisos (por ejemplo al iniciar Fortnite).\n- Macros: el aviso de Mia Premium ya no menciona kuda.gg, solo te indica pasarte por Lounge si te interesa.\n\n### Cómo actualizar\n\n- **Usuarios con el launcher instalado:** abre Mia Launcher; el actualizador descargará e instalará esta versión automáticamente.\n- **Instalación nueva:** descarga `Mia-Launcher_0.1.62_x64-setup.exe` en los assets de esta release y ejecuta el instalador.\n\n### Requisitos\n\n- Windows 10 u 11 (64 bits)\n- Conexión a internet estable\n- Cuenta de Discord (inicio de sesión obligatorio)\n\n### Soporte\n\n- Web: https://miadsc.xyz\n- Discord: https://discord.gg/miabot\n\n---\n\n*Mia Launcher no está afiliado a Epic Games. Fortnite es marca registrada de Epic Games, Inc.*",
+  "pub_date": "2026-12-29T03:04:29.740Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK1NCVkZHeEJrYmgyTVovNm1IQXU4bUdiUFpmcFV4RXZ5Ynd5VG9Kb2hCVUlOZE9jL0ErSEhwV29jeDhvcnBZelJYbit6YTlSVElqRHFmSkR2WnB0SzhEaUl0OVJKUXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjUwMzE4CWZpbGU6TWlhIExhdW5jaGVyXzAuMS42MV94NjQtc2V0dXAuZXhlClZuNjF6ay9mM3ZQNEdnNjZXRnlKak94NGtEQ0VTZ1FQWDBPYTJmeGN3U0xIRHR1cXBpU3FoSVhVTGZWdWRQZEJaejdOZitBUWpKTXJIQkdRMjVCVENRPT0K",
-      "url": "https://github.com/MyNameIsPako/Mia-Launcher/releases/download/v0.1.61/Mia-Launcher_0.1.61_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTK1NCVkZHeEJrYmg5ZGVzMUVOYWRCNy9hdklQNk04bThVQzJNYzlJQTJCRnZZNVhhSksxN1RucE9VeEtCZlJlbVdmZkFvaGpzN1RzVEpVSTEyb2lmdWl0WlplK3B4ZHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEzNDMzCWZpbGU6TWlhIExhdW5jaGVyXzAuMS42Ml94NjQtc2V0dXAuZXhlClY5UHFLc1dXWDlTMlVxT3VnQlc0QXBUTG5QMnV1ZmVGZm94c1RQQk5HcCtJTGh0UFhRa2d3RWh4UmtaaW8rMFNWLzhDMkNibnZwOWtKS01RT3p2YkN3PT0K",
+      "url": "https://github.com/MyNameIsPako/Mia-Launcher/releases/download/v0.1.62/Mia-Launcher_0.1.62_x64-setup.exe"
     }
   }
 }
